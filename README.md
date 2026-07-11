@@ -108,6 +108,29 @@ The model was evaluated using:
 The Random Forest Classifier achieved a high classification accuracy on the test dataset.
 
 ---
+## 📸 Sample Outputs
+
+### Pair Plot
+
+![Pair Plot](/images/pairplot.png)
+
+---
+
+### Correlation Heatmap
+
+![Correlation Heatmap](/images/heatmap.png)
+
+---
+
+### Confusion Matrix
+
+![Confusion Matrix](images/confusion_matrix.png)
+
+---
+
+### Feature Importance
+
+![Feature Importance](images/feature_importance.png)
 
 ## 📁 Project Structure
 
